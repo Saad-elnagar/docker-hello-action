@@ -1,2 +1,2 @@
 FROM alpine:3.20
-CMD ["echo", "Hello from Docker Hub via GitHub Actions"]
+CMD ["echo", "Hello from Saad, my first Docker image"]
