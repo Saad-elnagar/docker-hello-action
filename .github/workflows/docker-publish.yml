@@ -19,3 +19,5 @@ jobs:
           context: .
           push: true
           tags: ${{ secrets.DOCKERHUB_USERNAME }}/docker-hello-action:latest
+      - name: Run the container and show the Java output
+        run: docker run --rm sa3doon/docker-hello-action:latest
